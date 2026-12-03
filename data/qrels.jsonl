@@ -1,0 +1,249 @@
+{"query_id":"q001","product_id":"B0723H8HJY|amazon.com","relevance":2,"reason":"Gray/stone fabric sectional sofa; visually and textually matches sofa need; no leather evidence, though sectional size is on the larger side."}
+{"query_id":"q001","product_id":"B086B5MRFB|amazon.in","relevance":2,"reason":"Grey fabric sofa bed; strong category/color/material match for a living-room sofa and does not violate the not-leather constraint."}
+{"query_id":"q001","product_id":"B073G8Q656|amazon.com","relevance":2,"reason":"Grey taupe slipcovered sofa/couch; fabric/cotton evidence and visual sofa match; suitable living-room result."}
+{"query_id":"q001","product_id":"B07B4MRLT8|amazon.com","relevance":2,"reason":"Grey slipcovered sofa/couch with fabric cover; strong sofa and color match; no leather evidence."}
+{"query_id":"q001","product_id":"B07BWJCVR2|amazon.com","relevance":1,"reason":"Grey taupe chaise sofa/couch and fabric-like slipcover evidence; useful substitute but less clearly small and more chaise/sectional than requested."}
+{"query_id":"q001","product_id":"B07B4D88DY|amazon.com","relevance":1,"reason":"Charcoal grey sectional sofa matches broad category and color family, but is large and material is not clearly fabric."}
+{"query_id":"q001","product_id":"B07QJXW4JR|amazon.com","relevance":2,"reason":"Light grey loveseat sofa; visually compact and suitable for a small living room; no leather evidence."}
+{"query_id":"q001","product_id":"B072PZJZXW|amazon.com","relevance":2,"reason":"Pewter velvet loveseat sofa; compact sofa and non-leather fabric-like material; color is close to gray."}
+{"query_id":"q001","product_id":"B07B4D4964|amazon.com","relevance":1,"reason":"Pewter chaise sectional sofa is relevant to sofa/gray family, but it is large and less clearly suited to a small living room."}
+{"query_id":"q001","product_id":"B07K2JGTDN|amazon.com","relevance":0,"reason":"This is a fabric swatch, not a sofa product; it does not satisfy the product need."}
+{"query_id":"q001","product_id":"B07HPNBTHF|amazon.co.uk","relevance":0,"reason":"Sofa category is relevant, but material is explicitly leather, violating the not-leather constraint."}
+{"query_id":"q001","product_id":"B07PC11RS2|amazon.com","relevance":0,"reason":"Loveseat sofa category is relevant, but title/material indicate leather, violating the not-leather constraint."}
+{"query_id":"q002","product_id":"B07QC85YG7|amazon.com","relevance":1,"reason":"Wood coffee table with modern/simple look, but no clear storage feature is visible or described."}
+{"query_id":"q002","product_id":"B07QC861L7|amazon.com","relevance":2,"reason":"Modern wooden coffee table with drawer/open storage; strong match for storage and style."}
+{"query_id":"q002","product_id":"B07DBF3VJY|amazon.com","relevance":2,"reason":"Wood shelf storage coffee table; strong match for coffee table with storage."}
+{"query_id":"q002","product_id":"B07RMYYLWY|amazon.co.uk","relevance":2,"reason":"Coffee table with sliding door storage and wood/brown finish; strong functional match."}
+{"query_id":"q002","product_id":"B07GF51SLB|amazon.co.uk","relevance":2,"reason":"Rectangular coffee table with shelf and walnut veneer; modern wood storage/shelf match."}
+{"query_id":"q002","product_id":"B07QJLWJJM|amazon.ca","relevance":1,"reason":"Wood coffee table with visible lower shelf-like structure, but storage is not explicit and style is less clearly modern."}
+{"query_id":"q002","product_id":"B07SSCJKLN|amazon.in","relevance":1,"reason":"Wood coffee table and likely lower shelf, but storage is weakly specified and design is less clearly modern."}
+{"query_id":"q002","product_id":"B075Z8KXW7|amazon.com","relevance":1,"reason":"Wood coffee table with lower shelf, but farmhouse/rustic style is less aligned with modern."}
+{"query_id":"q002","product_id":"B07K7NNS6N|amazon.co.uk","relevance":1,"reason":"Coffee table with wood frame and shelf, but glass top and storage are only partial matches."}
+{"query_id":"q002","product_id":"B07K7K4CM2|amazon.co.uk","relevance":1,"reason":"Coffee table with wood frame and shelf, but glass top and storage are only partial matches."}
+{"query_id":"q002","product_id":"B07J1YW3YT|amazon.com","relevance":2,"reason":"Lift-top storage coffee table in wood/natural finish; strong match for storage and coffee-table function."}
+{"query_id":"q003","product_id":"B07HSKB7B4|amazon.com","relevance":0,"reason":"Dining chair, not an office chair; violates the explicit not-a-dining-chair constraint and is not black."}
+{"query_id":"q003","product_id":"B081HX9SRM|amazon.co.uk","relevance":2,"reason":"Black ergonomic office chair with armrests; strong match to query."}
+{"query_id":"q003","product_id":"B081HWKWN6|amazon.co.uk","relevance":2,"reason":"Black mesh computer/office chair with adjustable armrests; strong match to query."}
+{"query_id":"q003","product_id":"B07B83KVGK|amazon.com","relevance":0,"reason":"Wood dining chair; wrong color and violates the not-a-dining-chair constraint."}
+{"query_id":"q003","product_id":"B07T4BMN8Z|amazon.co.uk","relevance":0,"reason":"Lumbar support pillow/accessory, not an office chair with armrests."}
+{"query_id":"q003","product_id":"B07SSHYD2Z|amazon.co.uk","relevance":2,"reason":"Black swivel office chair with medium back and armrest; strong match."}
+{"query_id":"q003","product_id":"B07R41343J|amazon.co.uk","relevance":0,"reason":"Dining chair cover, not an office chair; violates category intent despite black color."}
+{"query_id":"q003","product_id":"B075Z6S94K|amazon.com","relevance":1,"reason":"Office chair with arms, but color is aqua/teal rather than black; partial substitute only."}
+{"query_id":"q003","product_id":"B083739MDS|amazon.com","relevance":0,"reason":"Black shop stool/garage seat, not an office chair and no armrests."}
+{"query_id":"q003","product_id":"B084W339RK|amazon.com","relevance":0,"reason":"Dining chair with casters; not black and violates the not-a-dining-chair constraint."}
+{"query_id":"q003","product_id":"B07QLGRVPN|amazon.in","relevance":2,"reason":"Black mesh office chair; visual result shows armrests and the title matches office chair."}
+{"query_id":"q003","product_id":"B07DBG291H|amazon.com","relevance":0,"reason":"Upholstered accent chair, not a black office chair with armrests."}
+{"query_id":"q003","product_id":"B084S1DM72|amazon.com","relevance":0,"reason":"Dining chair set; violates the explicit not-a-dining-chair constraint and is not black."}
+{"query_id":"q004","product_id":"B078S81KPH|amazon.com","relevance":1,"reason":"Bookcase/shelf form is relevant for books, but color is not clearly white and bedroom suitability is generic."}
+{"query_id":"q004","product_id":"B0851ZXS46|amazon.co.uk","relevance":2,"reason":"White wood shelf/bookcase-like unit; visually suitable as a bedroom bookshelf."}
+{"query_id":"q004","product_id":"B075ZF4S39|amazon.com","relevance":2,"reason":"White and sandstone 4-shelf bookcase; strong bookshelf match and appropriate for a bedroom."}
+{"query_id":"q004","product_id":"B07P65599S|amazon.com","relevance":1,"reason":"White bookcase storage headboard can hold books in a bedroom, but it is a headboard rather than a standalone bookshelf."}
+{"query_id":"q004","product_id":"B07PPNNCM2|amazon.com","relevance":2,"reason":"White 5-tier ladder bookshelf organizer; strong visual and textual match for a bedroom bookshelf."}
+{"query_id":"q004","product_id":"B07QF9X1LH|amazon.com","relevance":2,"reason":"White modern bookcase; strong match for a white bookshelf usable in a bedroom."}
+{"query_id":"q004","product_id":"B07QD6TXWS|amazon.com","relevance":0,"reason":"Nightstand/table, not a bookshelf; white color alone is insufficient."}
+{"query_id":"q004","product_id":"B07RLM2JNX|amazon.in","relevance":1,"reason":"Mini bookcase/shelf is relevant, but it is brown/wenge rather than white."}
+{"query_id":"q004","product_id":"B07MKHHP34|amazon.in","relevance":1,"reason":"Book shelf category is relevant, but walnut color does not match the requested white bookshelf."}
+{"query_id":"q004","product_id":"B07QC85X9C|amazon.com","relevance":2,"reason":"White modern bookcase with open sides; strong bookshelf match and bedroom-compatible."}
+{"query_id":"q004","product_id":"B07PYL46GJ|amazon.com","relevance":1,"reason":"Desk with open bookshelves provides shelf storage, but primary product is a desk rather than a bedroom bookshelf."}
+{"query_id":"q004","product_id":"B07TX2D4XN|amazon.co.uk","relevance":1,"reason":"Cube bookcase/shelf could work for bedroom books, but light oak/brown is not white."}
+{"query_id":"q004","product_id":"B088HFYZS4|amazon.com","relevance":1,"reason":"White floating shelves are relevant storage/display shelves, but not a full bookshelf/bookcase."}
+{"query_id":"q005","product_id":"B07B51946F|amazon.com","relevance":0,"reason":"Explicit table/desk lamp; violates the not-a-table-lamp constraint."}
+{"query_id":"q005","product_id":"B075X2YJHZ|amazon.com","relevance":2,"reason":"Tripod floor lamp; strong floor-lamp match for living room use."}
+{"query_id":"q005","product_id":"B07DBCMTPB|amazon.com","relevance":2,"reason":"Living room floor lamp explicitly named; strong match and not a table lamp."}
+{"query_id":"q005","product_id":"B07QD5SXJH|amazon.in","relevance":2,"reason":"Arc floor lamp with shade; visually and textually matches living-room floor lamp."}
+{"query_id":"q005","product_id":"B0824F7ZLF|amazon.com","relevance":2,"reason":"Downbridge floor lamp; strong floor-lamp match and not a table lamp."}
+{"query_id":"q005","product_id":"B07B4ZK8BR|amazon.com","relevance":2,"reason":"Floor lamp with integrated side table; still primarily a floor lamp and not a table lamp."}
+{"query_id":"q005","product_id":"B075X2NLJZ|amazon.com.au","relevance":0,"reason":"Explicit table lamp; violates the not-a-table-lamp constraint."}
+{"query_id":"q005","product_id":"B075X3S2Z6|amazon.ca","relevance":2,"reason":"65-inch tree lamp standing on the floor; good living-room floor-lamp match."}
+{"query_id":"q005","product_id":"B075X1T517|amazon.in","relevance":0,"reason":"Explicit table lamp; violates the not-a-table-lamp constraint."}
+{"query_id":"q005","product_id":"B07B4SCBPS|amazon.in","relevance":0,"reason":"Task lamp/desk-style lamp, not a floor lamp for a living room."}
+{"query_id":"q005","product_id":"B0742DNY41|amazon.sg","relevance":2,"reason":"Marble and brass floor lamp; strong floor-lamp match and not a table lamp."}
+{"query_id":"q005","product_id":"B0825CXG8H|amazon.com","relevance":0,"reason":"Explicit table lamp; violates the not-a-table-lamp constraint."}
+{"query_id":"q006","product_id":"B075YQXRJM|amazon.com","relevance":1,"reason":"Dining/kitchen table is relevant and likely seats four, but it is rectangular rather than round."}
+{"query_id":"q006","product_id":"B07BDVBFH5|amazon.co.uk","relevance":0,"reason":"Flatware service for four, not a dining table."}
+{"query_id":"q006","product_id":"B083SYCS14|amazon.in","relevance":1,"reason":"Dining table set is relevant, but it is a six-seater and not round."}
+{"query_id":"q006","product_id":"B085ZKX1TB|amazon.com","relevance":1,"reason":"Four-seater dining table set matches capacity/use, but visual/table shape is not round."}
+{"query_id":"q006","product_id":"B00R3Z4J7U|amazon.ca","relevance":0,"reason":"Round dinnerware service for four, not a dining table."}
+{"query_id":"q006","product_id":"B00DBSSHTY|amazon.co.uk","relevance":2,"reason":"Round dining table, visually round and plausibly suitable for four people; outdoor/garden use is acceptable as a table substitute."}
+{"query_id":"q006","product_id":"B085Z6C2J4|amazon.in","relevance":1,"reason":"Dining table set is relevant, but it is a six-seater with bench and not round."}
+{"query_id":"q006","product_id":"B0157FD02C|primenow.amazon.com","relevance":0,"reason":"Dinnerware set for four, not a dining table."}
+{"query_id":"q006","product_id":"B083SWXZBZ|amazon.in","relevance":1,"reason":"Four-seater dining table set matches capacity/use, but it is not round."}
+{"query_id":"q006","product_id":"B00LFIZ4FW|amazon.co.uk","relevance":0,"reason":"Dining table cover, not a dining table."}
+{"query_id":"q007","product_id":"B071LQHVJZ|amazon.com","relevance":2,"reason":"Beige wool area rug with a simple interlocking pattern; strong match and not colorful."}
+{"query_id":"q007","product_id":"B07GFGV877|amazon.co.uk","relevance":0,"reason":"Area rug category is relevant, but it is navy blue/abstract rather than beige and simple."}
+{"query_id":"q007","product_id":"B082Q8NLZ3|amazon.com","relevance":0,"reason":"Beige product, but it is a sofa slipcover, not an area rug."}
+{"query_id":"q007","product_id":"B07V7G8L8Y|amazon.co.uk","relevance":0,"reason":"Rug underlay/pad, not a decorative beige area rug."}
+{"query_id":"q007","product_id":"B084H87DQZ|amazon.ae","relevance":0,"reason":"Area rug, but visual design is colorful/geometric and violates the not-colorful/simple intent."}
+{"query_id":"q007","product_id":"B07KKFVFL4|amazon.co.uk","relevance":0,"reason":"Black anti-fatigue desk mat, not a beige area rug."}
+{"query_id":"q007","product_id":"B07KRN2386|amazon.co.uk","relevance":1,"reason":"Rug category and relatively neutral/simple look, but not clearly beige area rug."}
+{"query_id":"q007","product_id":"B07TCGFHRD|amazon.co.uk","relevance":1,"reason":"Rectangular area rug with simple geometric pattern, but grey rather than beige."}
+{"query_id":"q007","product_id":"B075LCPZFP|amazon.co.uk","relevance":0,"reason":"Pink floral rug; colorful and not beige/simple."}
+{"query_id":"q007","product_id":"B07KKRQXXK|amazon.co.uk","relevance":0,"reason":"Black anti-fatigue standing desk mat, not a beige area rug."}
+{"query_id":"q007","product_id":"B0794PSNTT|amazon.ca","relevance":0,"reason":"Traditional/floral patterned area rug; not beige/simple and appears more decorative/colorful than requested."}
+{"query_id":"q007","product_id":"B075JR5KF5|amazon.co.uk","relevance":0,"reason":"Traditional red/patterned rug; violates the not-colorful/simple beige rug requirement."}
+{"query_id":"q008","product_id":"B07M6PKCQQ|amazon.com","relevance":1,"reason":"Small storage bench with cabinet-like shoe storage, useful for entryway, but not primarily a cabinet."}
+{"query_id":"q008","product_id":"B07DBGHYG6|amazon.com","relevance":1,"reason":"Storage bench with shelves is suitable for an entryway, but it is a bench rather than a cabinet."}
+{"query_id":"q008","product_id":"B07847Y5BG|amazon.co.uk","relevance":2,"reason":"Shoe cabinet/cupboard/organizer; strong entryway storage cabinet match."}
+{"query_id":"q008","product_id":"B073G947XM|amazon.com","relevance":1,"reason":"Storage bench provides small storage, but it is not a cabinet and entryway use is not primary."}
+{"query_id":"q008","product_id":"B07GFDZWMS|amazon.co.uk","relevance":2,"reason":"Three-door shoe cabinet/cupboard organizer; strong small entryway storage cabinet match."}
+{"query_id":"q008","product_id":"B07XKC5BCW|amazon.ca","relevance":1,"reason":"Small wall storage cabinet, but intended more for wall/kitchen decor than entryway floor storage."}
+{"query_id":"q008","product_id":"B07MF1RR2V|amazon.com","relevance":1,"reason":"Shoe storage bench is entryway-relevant, but not primarily a cabinet."}
+{"query_id":"q008","product_id":"B07DBDTCTY|amazon.com","relevance":1,"reason":"Explicit entryway cushioned storage bench; useful substitute, but not a cabinet."}
+{"query_id":"q008","product_id":"B07QD6V13M|amazon.com","relevance":1,"reason":"Small storage cabinet, but media-cabinet use is less aligned with entryway storage."}
+{"query_id":"q008","product_id":"B07P64ZJQG|amazon.com","relevance":1,"reason":"Shoe bench with cubbies is entryway-relevant storage, but it is a bench rather than cabinet."}
+{"query_id":"q008","product_id":"B07B8FHTJ4|amazon.com","relevance":1,"reason":"Wall-mounted storage cabinet organizer, but not clearly an entryway cabinet and very small/shallow."}
+{"query_id":"q008","product_id":"B07DBB1S8N|amazon.com","relevance":1,"reason":"Explicit entryway storage bench; good substitute for entryway storage but not a cabinet."}
+{"query_id":"q009","product_id":"B0728HGGPC|amazon.in","relevance":2,"reason":"Stainless steel kitchen knife set; no plastic-handle evidence and visually has metal/black riveted handles."}
+{"query_id":"q009","product_id":"B0711YD5TK|amazon.in","relevance":2,"reason":"Stainless steel utility kitchen knife set; matches knife set and no plastic-handle evidence."}
+{"query_id":"q009","product_id":"B088TLCM3D|amazon.in","relevance":1,"reason":"Includes stainless kitchen knife plus shears; partial knife-set match but not a pure knife set."}
+{"query_id":"q009","product_id":"B0719QB6HX|amazon.in","relevance":1,"reason":"Includes detachable shears and two stainless kitchen knives; useful partial match but mixed with shears."}
+{"query_id":"q009","product_id":"B0719QB6HV|amazon.in","relevance":2,"reason":"Stainless steel chef's knife set; strong knife-set match with no plastic-handle evidence."}
+{"query_id":"q009","product_id":"B07P6XKV3B|amazon.in","relevance":0,"reason":"Knife set category is relevant, but material field indicates plastic handle, violating not-plastic-handle constraint."}
+{"query_id":"q009","product_id":"B07PBBWVHY|amazon.in","relevance":0,"reason":"Vegetable masher, not a kitchen knife set; also has plastic material."}
+{"query_id":"q009","product_id":"B0719QB6HW|amazon.in","relevance":2,"reason":"Stainless steel utility knife set; strong match to stainless kitchen knife set with no plastic-handle evidence."}
+{"query_id":"q009","product_id":"B00R3Z49G6|primenow.amazon.com","relevance":2,"reason":"Large kitchen knife block set with high-carbon stainless-steel blades; no plastic-handle evidence and strong set match."}
+{"query_id":"q009","product_id":"B071SDYY6N|amazon.in","relevance":1,"reason":"Stainless steel chef's knife, but it appears to be a single knife rather than a set."}
+{"query_id":"q010","product_id":"B075HXLWT5|amazon.com","relevance":0,"reason":"Stoneware opaque vase, not transparent glass; also not tall."}
+{"query_id":"q010","product_id":"B078JFFX4L|amazon.com","relevance":0,"reason":"Ceramic opaque flower vase; violates the not-ceramic and transparent requirements."}
+{"query_id":"q010","product_id":"B075HXPFTG|amazon.com","relevance":0,"reason":"Stoneware/opaque white vase, not transparent glass and not tall enough."}
+{"query_id":"q010","product_id":"B078JJDPR2|amazon.com","relevance":0,"reason":"Ceramic-style opaque colored vase; not transparent glass and violates not-ceramic intent."}
+{"query_id":"q010","product_id":"B078JMJC49|amazon.com","relevance":0,"reason":"Ceramic opaque vase; tall enough but not transparent glass and violates not-ceramic constraint."}
+{"query_id":"q010","product_id":"B078JGRLCJ|amazon.com","relevance":0,"reason":"Round ceramic opaque vase; not transparent, not tall, and violates not-ceramic constraint."}
+{"query_id":"q010","product_id":"B075HWDTMM|amazon.com","relevance":0,"reason":"Tall flower vase but stoneware/opaque, so it fails transparent glass and not-ceramic requirements."}
+{"query_id":"q010","product_id":"B078JGHZT3|amazon.com","relevance":0,"reason":"Opaque ceramic-style vase; not transparent glass and violates not-ceramic intent."}
+{"query_id":"q010","product_id":"B075HWX46N|amazon.com","relevance":0,"reason":"Opaque blue decorative vase; not transparent glass despite being relatively tall."}
+{"query_id":"q010","product_id":"B075HR7DM7|amazon.com","relevance":0,"reason":"Stoneware opaque vase, not transparent glass and not tall."}
+{"query_id":"q010","product_id":"B086XH2CBN|amazon.ca","relevance":1,"reason":"Clear glass vase set satisfies transparent glass and not-ceramic, but visual shape is more tumbler-like and not clearly tall flower vase."}
+{"query_id":"q010","product_id":"B075HXLWTN|amazon.com","relevance":0,"reason":"Stoneware opaque flower vase; not transparent glass and violates not-ceramic intent."}
+{"query_id":"q011","product_id":"B07B4Z7MRL|amazon.com","relevance":0,"reason":"Wood underbed storage box, not the slatted wood bed/platform shown in the image query."}
+{"query_id":"q011","product_id":"B07JZKSPY2|amazon.com","relevance":1,"reason":"Bed frame function is related, but visual match is weak because it is a black metal support frame rather than a natural wood slatted platform."}
+{"query_id":"q011","product_id":"B07WYY1FSY|amazon.sa","relevance":0,"reason":"Small wood cabinet/nightstand; not visually or functionally close to the bed/platform query image."}
+{"query_id":"q011","product_id":"B086TGRSBG|amazon.com","relevance":2,"reason":"Wood platform bed with visible slat support and natural/rustic finish; strongest visual and functional match to the query image."}
+{"query_id":"q011","product_id":"B07B51H7B1|amazon.com","relevance":1,"reason":"Wood platform bed is relevant, but the headboard/full bed appearance differs from the open slatted platform in the query image."}
+{"query_id":"q011","product_id":"B07D49ZZ6S|amazon.com","relevance":1,"reason":"Bed frame function is related, but the black metal frame is visually much less similar than the wood slatted query image."}
+{"query_id":"q011","product_id":"B088V8YGYM|amazon.com","relevance":1,"reason":"Bed foundation/frame is related, but dark upholstered/grey look is a weak visual match to the natural wood slatted query image."}
+{"query_id":"q011","product_id":"B07CVC1Q7C|amazon.com","relevance":1,"reason":"Rustic wood bed frame is relevant, but chest/headboard form differs from the open slatted platform query image."}
+{"query_id":"q011","product_id":"B07B4ZFC57|amazon.com","relevance":1,"reason":"Natural wood/rattan bed with headboard is related and visually in the same material family, but not the same open slatted platform shape."}
+{"query_id":"q011","product_id":"B07B4W2MFW|amazon.com","relevance":1,"reason":"Natural wood/rattan bed is related, but the full bed/headboard design only partially matches the slatted platform query image."}
+{"query_id":"q011","product_id":"B0869LMTKP|amazon.ca","relevance":1,"reason":"Platform bed with wood slats is functionally related, but black/espresso metal-and-wood styling is visually less close."}
+{"query_id":"q011","product_id":"B07D4BHP6T|amazon.com","relevance":1,"reason":"Metal bed frame is functionally related but visually weak compared with the natural wood slatted query image."}
+{"query_id":"q011","product_id":"B07B4W2MFG|amazon.com","relevance":0,"reason":"Underbed storage box, not a bed/platform frame; visual similarity is insufficient."}
+{"query_id":"q011","product_id":"B07K6MBGYH|amazon.com","relevance":1,"reason":"Slatted bed frame shape is partially related, but black metal material/color is not close to the wood query image."}
+{"query_id":"q012","product_id":"B084W339RK|amazon.com","relevance":1,"reason":"Upholstered chair with casters is partially similar, but it is a dining-style chair rather than a dark office chair with a wheeled base."}
+{"query_id":"q012","product_id":"B081HWKWN6|amazon.co.uk","relevance":2,"reason":"Black ergonomic office chair with arms, headrest/high back, and wheeled base; strong visual/function match."}
+{"query_id":"q012","product_id":"B07SSHYD2Z|amazon.co.uk","relevance":2,"reason":"Black swivel office chair with armrests and caster base; strong category and visual match, though back is simpler."}
+{"query_id":"q012","product_id":"B07R1PVS26|amazon.com","relevance":0,"reason":"Rolling shop stool has wheels but no back or arms; not close to the office-chair query image."}
+{"query_id":"q012","product_id":"B0854SBC3F|amazon.com","relevance":1,"reason":"Swivel accent chair has some chair similarity, but color/style/base do not match the dark office chair query image."}
+{"query_id":"q012","product_id":"B0714QGRSL|amazon.com","relevance":0,"reason":"Cognac leather armchair is not a dark office chair and lacks caster/office-base features."}
+{"query_id":"q012","product_id":"B0792JGRNS|amazon.ca","relevance":1,"reason":"Dark leather wingback chair has similar dark upholstered high-back feel, but lacks wheeled office base and office-chair form."}
+{"query_id":"q012","product_id":"B07HSKB7B4|amazon.com","relevance":0,"reason":"Dining chair form and grey color are not close enough to the dark wheeled office chair query image."}
+{"query_id":"q012","product_id":"B07CSX7N4X|amazon.com","relevance":0,"reason":"Material swatch, not a chair."}
+{"query_id":"q012","product_id":"B07QLGRVPN|amazon.in","relevance":2,"reason":"Black mesh office chair with arms and wheeled base; strong match to the office-chair query image."}
+{"query_id":"q012","product_id":"B07TTHJJKQ|amazon.com","relevance":0,"reason":"Bar stool, not an office chair; lacks the wheeled office-chair form."}
+{"query_id":"q012","product_id":"B081HX9SRM|amazon.co.uk","relevance":2,"reason":"Black high-back mesh office chair with armrests and wheels; strong visual/function match."}
+{"query_id":"q012","product_id":"B07KR2S2FP|amazon.com","relevance":0,"reason":"Swatch, not a chair."}
+{"query_id":"q013","product_id":"B07QYB14F4|amazon.ca","relevance":1,"reason":"Computer task chair with casters is related, but red low-back style is visually far from the black racing/gaming chair query image."}
+{"query_id":"q013","product_id":"B07QLGRVPN|amazon.in","relevance":1,"reason":"Black wheeled office chair with arms is related, but mid-back mesh style is not a close racing/gaming-chair match."}
+{"query_id":"q013","product_id":"B07CSX7N4X|amazon.com","relevance":0,"reason":"Black material swatch, not a chair."}
+{"query_id":"q013","product_id":"B081HWKWN6|amazon.co.uk","relevance":2,"reason":"Black high-back ergonomic office chair with headrest, arms, and wheels; closest available match to the racing-style query image."}
+{"query_id":"q013","product_id":"B07SSHYD2Z|amazon.co.uk","relevance":1,"reason":"Black wheeled office chair with arms is related, but lacks the tall racing/high-back visual style."}
+{"query_id":"q013","product_id":"B07TTHJJKQ|amazon.com","relevance":0,"reason":"Kitchen bar stool, not a gaming or office chair."}
+{"query_id":"q013","product_id":"B081HX9SRM|amazon.co.uk","relevance":2,"reason":"Black high-back mesh office chair with armrests and wheels; strong partial-to-strong visual match to the black racing-style query image."}
+{"query_id":"q013","product_id":"B07R1PVS26|amazon.com","relevance":0,"reason":"Shop stool with wheels but no back/arms; not close to the gaming-chair query image."}
+{"query_id":"q013","product_id":"B07QX2BYDH|amazon.com","relevance":0,"reason":"Gaming desk, not a chair."}
+{"query_id":"q013","product_id":"B0792JGRNS|amazon.ca","relevance":1,"reason":"Dark wingback chair shares dark high-back upholstery, but it is not an office/gaming chair and lacks wheels."}
+{"query_id":"q013","product_id":"B083739MDS|amazon.com","relevance":0,"reason":"Rolling shop stool, not a gaming or office chair with back/arms."}
+{"query_id":"q014","product_id":"B0714QGRSL|amazon.com","relevance":0,"reason":"Cognac armchair, not black and lacks office-chair caster base."}
+{"query_id":"q014","product_id":"B0792JGRNS|amazon.ca","relevance":1,"reason":"Dark wingback leather chair resembles a padded high-back seat, but it is not an office chair and lacks wheels/armrest base structure."}
+{"query_id":"q014","product_id":"B083739MDS|amazon.com","relevance":0,"reason":"Shop stool, not an executive office chair."}
+{"query_id":"q014","product_id":"B075Z6S94K|amazon.com","relevance":1,"reason":"Swivel office chair with arms is related, but teal color and low accent-chair shape are visually far from the black executive query image."}
+{"query_id":"q014","product_id":"B07CSX7N4X|amazon.com","relevance":0,"reason":"Material swatch, not a chair."}
+{"query_id":"q014","product_id":"B07SSHYD2Z|amazon.co.uk","relevance":1,"reason":"Black office chair with arms and wheels, but mesh mid-back style is less close to the padded executive query image."}
+{"query_id":"q014","product_id":"B081HWKWN6|amazon.co.uk","relevance":2,"reason":"Black high-back office chair with headrest, arms, and wheeled base; strong visual/function match."}
+{"query_id":"q014","product_id":"B081HX9SRM|amazon.co.uk","relevance":2,"reason":"Black high-back office chair with armrests and wheels; strong match to the executive office-chair query image."}
+{"query_id":"q014","product_id":"B07R1PVS26|amazon.com","relevance":0,"reason":"Shop stool with wheels but no back/arms; not close to the office chair query image."}
+{"query_id":"q014","product_id":"B07QLGRVPN|amazon.in","relevance":1,"reason":"Black office chair with arms and wheels, but mid-back mesh style is only a partial visual match."}
+{"query_id":"q014","product_id":"B07TTHJJKQ|amazon.com","relevance":0,"reason":"Bar stool, not an executive office chair."}
+{"query_id":"q015","product_id":"B07PRLMQFV|amazon.ca","relevance":2,"reason":"Chrome stand-up round paper towel holder; near-exact visual and category match to the query image."}
+{"query_id":"q015","product_id":"B07QD5SXJH|amazon.in","relevance":0,"reason":"Arc floor lamp, not a paper towel holder; visual shape and function differ."}
+{"query_id":"q015","product_id":"B07PM7MNY3|amazon.ca","relevance":2,"reason":"Chrome stand-up paper towel holder; near-exact visual/category match to the query image."}
+{"query_id":"q015","product_id":"B07B4SCBPS|amazon.in","relevance":0,"reason":"Task lamp, not a paper towel holder."}
+{"query_id":"q015","product_id":"B0742DNY41|amazon.sg","relevance":0,"reason":"Floor lamp, not a paper towel holder; vertical stand similarity is too weak."}
+{"query_id":"q015","product_id":"B07DBCMTPB|amazon.com","relevance":0,"reason":"Floor lamp with shade, not a paper towel holder."}
+{"query_id":"q015","product_id":"B075X2YJHZ|amazon.com","relevance":0,"reason":"Tripod spotlight floor lamp, visually and functionally unlike the paper towel holder query."}
+{"query_id":"q015","product_id":"B0824F7ZLF|amazon.com","relevance":0,"reason":"Floor lamp, not a paper towel holder."}
+{"query_id":"q015","product_id":"B075X3S2Z6|amazon.ca","relevance":0,"reason":"Tree lamp with bulbs, not a paper towel holder."}
+{"query_id":"q015","product_id":"B0825D87LB|amazon.com","relevance":0,"reason":"Glass table lamp, not a paper towel holder."}
+{"query_id":"q015","product_id":"B07Y1QDTWC|amazon.sg","relevance":0,"reason":"Light bulb only, not the stand-up paper towel holder shown in the query image."}
+{"query_id":"q016","product_id":"B07YZT1DGN|amazon.com","relevance":1,"reason":"Patio market umbrella with similar shape, but taupe brown rather than the requested black version."}
+{"query_id":"q016","product_id":"B000KBLN96|amazon.com","relevance":1,"reason":"Market umbrella in a dark hunter color and similar outdoor style, but not black."}
+{"query_id":"q016","product_id":"B07BK3R536|amazon.com","relevance":0,"reason":"Patio umbrella category matches, but it is white/light and violates the requested black version."}
+{"query_id":"q016","product_id":"B07Y5XQ2LS|amazon.in","relevance":0,"reason":"Black color matches, but the product is disposable cutlery, not a patio umbrella."}
+{"query_id":"q016","product_id":"B00GBVDYRS|amazon.com","relevance":1,"reason":"Outdoor market umbrella with similar visual form, but color is not clearly black."}
+{"query_id":"q016","product_id":"B07BK4RDZN|amazon.ae","relevance":0,"reason":"Patio umbrella category matches, but the beige/white striped color violates the black requirement."}
+{"query_id":"q016","product_id":"B008U4QI18|amazon.com","relevance":2,"reason":"Black market patio umbrella; strongest match to the query image and black-color constraint."}
+{"query_id":"q016","product_id":"B07BK4P5PX|amazon.co.uk","relevance":1,"reason":"Patio umbrella with similar structure and dark blue/white stripe, but not the requested black."}
+{"query_id":"q016","product_id":"B00LFIZ4FW|amazon.co.uk","relevance":0,"reason":"Dining table cover, not an umbrella; also conflicts with the not-for-dining intent."}
+{"query_id":"q016","product_id":"B07YZV1Z5M|amazon.com","relevance":0,"reason":"Patio umbrella category matches, but it is white/light rather than black."}
+{"query_id":"q016","product_id":"B07YG8QZ45|amazon.com.au","relevance":1,"reason":"Large outdoor patio umbrella with similar form and dark red color, but not black."}
+{"query_id":"q016","product_id":"B07XZK5XB9|amazon.ca","relevance":1,"reason":"Outdoor hanging patio umbrella is visually related, but taupe brown rather than black."}
+{"query_id":"q017","product_id":"B07HSBJ5D6|amazon.com","relevance":2,"reason":"Wooden dining chair with a similar upright chair silhouette; best match to same-shape-but-wooden intent."}
+{"query_id":"q017","product_id":"B0869LMTKP|amazon.ca","relevance":0,"reason":"Bed frame, not a chair; also explicitly includes metal."}
+{"query_id":"q017","product_id":"B07HSKB7B4|amazon.com","relevance":1,"reason":"Upholstered dining chair with arms has a similar seated shape, but it is not clearly wooden."}
+{"query_id":"q017","product_id":"B071PDYXRQ|amazon.com","relevance":1,"reason":"Accent chair is chair-shaped and uses ash material, but it is bulkier and not the same narrow dining-chair shape."}
+{"query_id":"q017","product_id":"B07DBF3V6X|amazon.com","relevance":1,"reason":"Accent chair is visually related as an upholstered chair, but material/shape are not the requested wooden version."}
+{"query_id":"q017","product_id":"B075X4VM6B|amazon.com","relevance":0,"reason":"Daybed sofa, not a chair of the same shape; material also includes metal."}
+{"query_id":"q017","product_id":"B0792JGRNS|amazon.ca","relevance":1,"reason":"Wingback chair is broadly chair-shaped, but leather/highback style and no clear wooden body make it only a weak visual match."}
+{"query_id":"q017","product_id":"B07B4MF6YH|amazon.com","relevance":0,"reason":"Ottoman, not a chair with the same shape."}
+{"query_id":"q017","product_id":"B072635G66|amazon.com","relevance":0,"reason":"Loveseat sofa, not the same chair shape; includes metal legs."}
+{"query_id":"q017","product_id":"B07B8NZMZF|amazon.com","relevance":0,"reason":"Wall clock, not a chair."}
+{"query_id":"q017","product_id":"B075Z8629F|amazon.com","relevance":0,"reason":"Side/end tables, not a chair; also includes metal frames."}
+{"query_id":"q017","product_id":"B086TGJFZK|amazon.com","relevance":0,"reason":"Metal bed frame, not a wooden chair."}
+{"query_id":"q017","product_id":"B07B4MS6SN|amazon.com","relevance":0,"reason":"Ottoman, not a chair with the same shape."}
+{"query_id":"q017","product_id":"B075ZBW1RR|amazon.com","relevance":0,"reason":"Bookcase/shelf, not a chair; also combines wood and metal."}
+{"query_id":"q017","product_id":"B072PZJZXW|amazon.com","relevance":0,"reason":"Loveseat sofa, not a chair of the same shape; includes metal legs."}
+{"query_id":"q018","product_id":"B07CZ5SP7N|amazon.ca","relevance":0,"reason":"Patio chair cover, not the larger chair item itself."}
+{"query_id":"q018","product_id":"B00S13DEMY|amazon.co.uk","relevance":0,"reason":"Patio chair cover, not a chair; does not satisfy larger similar item."}
+{"query_id":"q018","product_id":"B07K23YLR8|amazon.co.uk","relevance":0,"reason":"Drawer organizers, visually and functionally unrelated to the outdoor chair query."}
+{"query_id":"q018","product_id":"B07CYT5K6P|amazon.com.au","relevance":0,"reason":"Highback chair cover, not the actual larger chair product."}
+{"query_id":"q018","product_id":"B07Y2D8SF7|amazon.in","relevance":0,"reason":"Adjustable bed base, not a similar outdoor chair."}
+{"query_id":"q018","product_id":"B07QNWT95K|amazon.in","relevance":0,"reason":"Toiletry bag, unrelated to the chair image and size intent."}
+{"query_id":"q018","product_id":"B07XYN2GFR|amazon.com","relevance":0,"reason":"Kitchen sink organizer, not an outdoor chair."}
+{"query_id":"q018","product_id":"B0896G6LPJ|amazon.in","relevance":1,"reason":"Foldable camping chair is visually related, but it looks smaller/simpler than the larger item requested."}
+{"query_id":"q018","product_id":"B00GXD78YO|amazon.co.uk","relevance":1,"reason":"Outdoor garden chair and larger seating item, but not the same foldable/reclining visual style."}
+{"query_id":"q018","product_id":"B07VB44R5D|amazon.in","relevance":0,"reason":"Storage baskets, unrelated to the outdoor chair query."}
+{"query_id":"q018","product_id":"B07HMPPZRN|amazon.com","relevance":2,"reason":"Foldable rocking chair; strong visual/function match for a larger similar outdoor seating item."}
+{"query_id":"q018","product_id":"B07SXC4H2M|amazon.ca","relevance":2,"reason":"Foldable rocking chair with canopy; strong larger similar outdoor chair match."}
+{"query_id":"q018","product_id":"B07JGWT275|amazon.co.uk","relevance":0,"reason":"Storage basket, not a chair."}
+{"query_id":"q018","product_id":"B00GJTGCZI|amazon.com","relevance":2,"reason":"Outdoor furniture set includes larger sling seating with a similar patio-chair use case."}
+{"query_id":"q018","product_id":"B07VB46B69|amazon.in","relevance":0,"reason":"Storage basket set, unrelated to the chair query."}
+{"query_id":"q019","product_id":"B07HKCJF3T|amazon.in","relevance":2,"reason":"Plastic kitchen storage container set; strong visual and functional match."}
+{"query_id":"q019","product_id":"B07ZLWZTMK|amazon.com","relevance":1,"reason":"Kitchen storage bowls are related, but stainless steel bowls differ from the plastic-container visual."}
+{"query_id":"q019","product_id":"B07H8V7P3H|amazon.co.uk","relevance":0,"reason":"Bedroom wardrobe/cabinet, violating the kitchen-not-bedroom intent."}
+{"query_id":"q019","product_id":"B07YTLX7MV|amazon.co.uk","relevance":0,"reason":"Room divider, not kitchen storage containers."}
+{"query_id":"q019","product_id":"B07GFWW3S8|amazon.co.uk","relevance":0,"reason":"Wardrobe/cabinet for bedroom-like storage, not kitchen containers."}
+{"query_id":"q019","product_id":"B0852ZYV7H|amazon.in","relevance":2,"reason":"Plastic kitchen storage container set; strong match to kitchen use and visual container form."}
+{"query_id":"q019","product_id":"B07YTP7FL6|amazon.co.uk","relevance":0,"reason":"Room divider, unrelated to kitchen containers."}
+{"query_id":"q019","product_id":"B07GLZXBGG|amazon.in","relevance":2,"reason":"Multicolor plastic storage container set; strong visual match and kitchen-storage fit."}
+{"query_id":"q019","product_id":"B07GLDNKMB|amazon.in","relevance":2,"reason":"Multicolor snack container set; strong kitchen container match."}
+{"query_id":"q019","product_id":"B07PYKPBY9|amazon.co.uk","relevance":0,"reason":"Dresser/bedroom furniture, not kitchen storage containers."}
+{"query_id":"q019","product_id":"B07XGN4JQT|amazon.in","relevance":2,"reason":"Plastic storage container set; strong kitchen-style container match."}
+{"query_id":"q019","product_id":"B082MLBYMV|amazon.in","relevance":2,"reason":"Plastic kitchen storage container set; strong match to the query visual and kitchen constraint."}
+{"query_id":"q019","product_id":"B07GFRKNR1|amazon.co.uk","relevance":0,"reason":"Wardrobe/cabinet furniture, not kitchen containers."}
+{"query_id":"q019","product_id":"B07NGVP34H|amazon.in","relevance":2,"reason":"Plastic lunch/food storage containers; strong kitchen-use match."}
+{"query_id":"q019","product_id":"B07ZG5PW39|amazon.in","relevance":2,"reason":"Grocery jar set for kitchen storage; strong container match."}
+{"query_id":"q020","product_id":"B07HSBJ5D6|amazon.com","relevance":0,"reason":"Similar dining chair, but ivory/light; violates the darker-color request."}
+{"query_id":"q020","product_id":"B082VMWB4G|amazon.com","relevance":0,"reason":"Chair category is related, but chalk/light color violates the darker-color request and the shape differs."}
+{"query_id":"q020","product_id":"B07MBFDQLY|amazon.com","relevance":0,"reason":"White dining chair set; light color directly violates the darker-version constraint."}
+{"query_id":"q020","product_id":"B07B83KVGK|amazon.com","relevance":1,"reason":"Wood dining chair is a similar product and darker than white/ivory, but material/visual style differs from the upholstered query chair."}
+{"query_id":"q020","product_id":"B07KRBPKT6|amazon.com","relevance":0,"reason":"Light grey swatch, not a darker chair product."}
+{"query_id":"q020","product_id":"B07QJLBQBJ|amazon.com","relevance":0,"reason":"Dark color matches, but product is a wall light fixture, not a similar chair."}
+{"query_id":"q020","product_id":"B085693MWK|amazon.com","relevance":1,"reason":"Tan brown stool/chair-like seating is darker, but bar-stool form differs from the query dining chair."}
+{"query_id":"q020","product_id":"B07CSTYZFY|amazon.com","relevance":0,"reason":"Linen swatch, not a darker chair product."}
+{"query_id":"q020","product_id":"B07QD5RGPB|amazon.com","relevance":0,"reason":"Dark color matches, but product is a vanity light, not a chair."}
+{"query_id":"q020","product_id":"B07HSKXDRL|amazon.com","relevance":0,"reason":"Counter stool is chair-like, but chalk/light color violates the darker-color request."}
+{"query_id":"q020","product_id":"B07TZRJSQG|amazon.com","relevance":0,"reason":"Counter stool is chair-like, but chalk/light color violates the darker-color request."}
+{"query_id":"q020","product_id":"B0749TX8MM|amazon.co.uk","relevance":0,"reason":"Dark grey item, but it is a window blind rather than a similar chair."}
+{"query_id":"q020","product_id":"B07K7729MV|amazon.co.uk","relevance":0,"reason":"Chair covers are beige/light and not the darker chair product requested."}
+{"query_id":"q020","product_id":"B07QBQBXTD|amazon.com","relevance":1,"reason":"Dining chair category and somewhat darker hemp tone are relevant, but it is not a clearly dark version of the query chair."}
+{"query_id":"q020","product_id":"B07P1TL23R|amazon.com","relevance":0,"reason":"Oatmeal swatch, not a darker chair product."}
